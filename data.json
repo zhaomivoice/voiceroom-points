@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07T14:43:08.421Z",
+    "updatedAt": "2026-12-07T14:43:15.893Z",
     "version": 1,
     "season": {
       "name": "暂无赛季",
@@ -388,6 +388,14 @@
       "avatar": "",
       "totalPoints": 0,
       "joinDate": "2026-11-19",
+      "active": true
+    },
+    {
+      "id": "m1796654595893",
+      "name": "小炮",
+      "avatar": "",
+      "totalPoints": 0,
+      "joinDate": "2026-12-07",
       "active": true
     }
   ],
