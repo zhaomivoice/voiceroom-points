@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07T14:49:05.730Z",
+    "updatedAt": "2026-12-07T14:49:14.878Z",
     "version": 1,
     "season": {
       "name": "暂无赛季",
@@ -417,6 +417,14 @@
     {
       "id": "m1796654945730",
       "name": "铁锤",
+      "avatar": "",
+      "totalPoints": 0,
+      "joinDate": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "m1796654954878",
+      "name": "筱韵",
       "avatar": "",
       "totalPoints": 0,
       "joinDate": "2026-12-07",
