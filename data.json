@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07T14:48:59.239Z",
+    "updatedAt": "2026-12-07T14:49:05.730Z",
     "version": 1,
     "season": {
       "name": "暂无赛季",
@@ -411,6 +411,14 @@
       "name": "洛玖",
       "avatar": "",
       "totalPoints": 6,
+      "joinDate": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "m1796654945730",
+      "name": "铁锤",
+      "avatar": "",
+      "totalPoints": 0,
       "joinDate": "2026-12-07",
       "active": true
     }
