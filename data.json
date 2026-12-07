@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07T14:46:17.517Z",
+    "updatedAt": "2026-12-07T14:46:27.916Z",
     "version": 1,
     "season": {
       "name": "暂无赛季",
@@ -401,6 +401,14 @@
     {
       "id": "m1796654777517",
       "name": "流萤",
+      "avatar": "",
+      "totalPoints": 0,
+      "joinDate": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "m1796654787916",
+      "name": "洛玖",
       "avatar": "",
       "totalPoints": 0,
       "joinDate": "2026-12-07",
