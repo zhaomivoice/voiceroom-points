@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-09T07:27:26.329Z",
+    "updatedAt": "2026-12-09T07:28:40.876Z",
     "version": 1,
     "season": {
       "name": "暂无赛季",
@@ -106,7 +106,7 @@
       "id": "m1793026702979",
       "name": "阿清",
       "avatar": "",
-      "totalPoints": 179,
+      "totalPoints": 185,
       "joinDate": "2026-10-26",
       "active": true
     },
@@ -122,7 +122,7 @@
       "id": "m1793026834324",
       "name": "知秋",
       "avatar": "",
-      "totalPoints": 215,
+      "totalPoints": 221,
       "joinDate": "2026-10-26",
       "active": true
     },
@@ -130,7 +130,7 @@
       "id": "m1793026844685",
       "name": "安布",
       "avatar": "",
-      "totalPoints": 59,
+      "totalPoints": 65,
       "joinDate": "2026-10-26",
       "active": true
     },
@@ -146,7 +146,7 @@
       "id": "m1793026939309",
       "name": "晓雅",
       "avatar": "",
-      "totalPoints": 343,
+      "totalPoints": 349,
       "joinDate": "2026-10-26",
       "active": true
     },
@@ -218,7 +218,7 @@
       "id": "m1793282887941",
       "name": "安心",
       "avatar": "",
-      "totalPoints": 82,
+      "totalPoints": 88,
       "joinDate": "2026-10-29",
       "active": true
     },
@@ -338,7 +338,7 @@
       "id": "m1794066170268",
       "name": "飒飒",
       "avatar": "",
-      "totalPoints": 140,
+      "totalPoints": 146,
       "joinDate": "2026-11-07",
       "active": true
     },
@@ -4875,6 +4875,66 @@
       "ts": "2026-12-09T07:27:26.329Z",
       "memberId": "m1793026702979",
       "member": "阿清",
+      "delta": 6,
+      "reason": "打卡",
+      "admin": "admin",
+      "op": "add"
+    },
+    {
+      "id": "l1796801320876_mj1e",
+      "ts": "2026-12-09T07:28:40.876Z",
+      "memberId": "m1794066170268",
+      "member": "飒飒",
+      "delta": 6,
+      "reason": "打卡",
+      "admin": "admin",
+      "op": "add"
+    },
+    {
+      "id": "l1796801320876_os50",
+      "ts": "2026-12-09T07:28:40.876Z",
+      "memberId": "m1793026844685",
+      "member": "安布",
+      "delta": 6,
+      "reason": "打卡",
+      "admin": "admin",
+      "op": "add"
+    },
+    {
+      "id": "l1796801320876_6kvl",
+      "ts": "2026-12-09T07:28:40.876Z",
+      "memberId": "m1793026702979",
+      "member": "阿清",
+      "delta": 6,
+      "reason": "打卡",
+      "admin": "admin",
+      "op": "add"
+    },
+    {
+      "id": "l1796801320876_9upc",
+      "ts": "2026-12-09T07:28:40.876Z",
+      "memberId": "m1793026834324",
+      "member": "知秋",
+      "delta": 6,
+      "reason": "打卡",
+      "admin": "admin",
+      "op": "add"
+    },
+    {
+      "id": "l1796801320876_1dn6",
+      "ts": "2026-12-09T07:28:40.876Z",
+      "memberId": "m1793026939309",
+      "member": "晓雅",
+      "delta": 6,
+      "reason": "打卡",
+      "admin": "admin",
+      "op": "add"
+    },
+    {
+      "id": "l1796801320876_jb02",
+      "ts": "2026-12-09T07:28:40.876Z",
+      "memberId": "m1793282887941",
+      "member": "安心",
       "delta": 6,
       "reason": "打卡",
       "admin": "admin",
