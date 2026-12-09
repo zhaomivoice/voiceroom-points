@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-09T07:31:52.944Z",
+    "updatedAt": "2026-12-09T07:32:09.530Z",
     "version": 1,
     "season": {
       "name": "暂无赛季",
@@ -435,6 +435,14 @@
       "name": "曦曦",
       "avatar": "",
       "totalPoints": 5,
+      "joinDate": "2026-12-09",
+      "active": true
+    },
+    {
+      "id": "m1796801529530",
+      "name": "炮炮",
+      "avatar": "",
+      "totalPoints": 0,
       "joinDate": "2026-12-09",
       "active": true
     }
