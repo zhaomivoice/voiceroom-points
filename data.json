@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-09T07:32:09.530Z",
+    "updatedAt": "2026-12-09T07:32:18.351Z",
     "version": 1,
     "season": {
       "name": "暂无赛季",
@@ -442,7 +442,7 @@
       "id": "m1796801529530",
       "name": "炮炮",
       "avatar": "",
-      "totalPoints": 0,
+      "totalPoints": 6,
       "joinDate": "2026-12-09",
       "active": true
     }
@@ -5243,6 +5243,16 @@
       "ts": "2026-12-09T07:31:52.944Z",
       "memberId": "m1796654945730",
       "member": "铁锤",
+      "delta": 6,
+      "reason": "打卡",
+      "admin": "admin",
+      "op": "add"
+    },
+    {
+      "id": "l1796801538351_uis3",
+      "ts": "2026-12-09T07:32:18.351Z",
+      "memberId": "m1796801529530",
+      "member": "炮炮",
       "delta": 6,
       "reason": "打卡",
       "admin": "admin",
