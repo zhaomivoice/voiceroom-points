@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-09T07:08:57.699Z",
+    "updatedAt": "2026-12-09T07:09:08.181Z",
     "version": 1,
     "season": {
       "name": "暂无赛季",
@@ -434,7 +434,7 @@
       "id": "m1796800137699",
       "name": "曦曦",
       "avatar": "",
-      "totalPoints": 0,
+      "totalPoints": 5,
       "joinDate": "2026-12-09",
       "active": true
     }
@@ -4486,6 +4486,16 @@
       "memberId": "m1793282881450",
       "member": "四月",
       "delta": 3,
+      "reason": "活动",
+      "admin": "admin",
+      "op": "add"
+    },
+    {
+      "id": "l1796800148182_2hu9",
+      "ts": "2026-12-09T07:09:08.181Z",
+      "memberId": "m1796800137699",
+      "member": "曦曦",
+      "delta": 5,
       "reason": "活动",
       "admin": "admin",
       "op": "add"
