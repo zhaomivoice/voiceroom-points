@@ -5367,46 +5367,6 @@
       "reason": "打卡",
       "admin": "admin",
       "op": "add"
-    },
-    {
-      "id": "l1797694203880_vqrv",
-      "ts": "2026-12-19T15:30:03.877Z",
-      "memberId": "m1795075959696",
-      "member": "熱爱",
-      "delta": 5,
-      "reason": "批量录入验证",
-      "admin": "admin",
-      "op": "add"
-    },
-    {
-      "id": "l1797694203880_9xts",
-      "ts": "2026-12-19T15:30:03.877Z",
-      "memberId": "m1795075977638",
-      "member": "星烬",
-      "delta": 5,
-      "reason": "批量录入验证",
-      "admin": "admin",
-      "op": "add"
-    },
-    {
-      "id": "l1797694217787_m0gv",
-      "ts": "2026-12-19T15:30:17.787Z",
-      "memberId": "m1795075959696",
-      "member": "熱爱",
-      "delta": -5,
-      "reason": "批量录入验证回退",
-      "admin": "admin",
-      "op": "sub"
-    },
-    {
-      "id": "l1797694217787_rp1e",
-      "ts": "2026-12-19T15:30:17.787Z",
-      "memberId": "m1795075977638",
-      "member": "星烬",
-      "delta": -5,
-      "reason": "批量录入验证回退",
-      "admin": "admin",
-      "op": "sub"
     }
   ]
 }
