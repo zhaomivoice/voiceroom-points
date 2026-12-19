@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-10T13:35:48.374Z",
+    "updatedAt": "2026-12-19T15:30:03.877Z",
     "version": 1,
     "season": {
       "name": "暂无赛季",
@@ -378,7 +378,7 @@
       "id": "m1795075959696",
       "name": "熱爱",
       "avatar": "",
-      "totalPoints": 0,
+      "totalPoints": 5,
       "joinDate": "2026-11-19",
       "active": true
     },
@@ -386,7 +386,7 @@
       "id": "m1795075977638",
       "name": "星烬",
       "avatar": "",
-      "totalPoints": 0,
+      "totalPoints": 5,
       "joinDate": "2026-11-19",
       "active": true
     },
@@ -5365,6 +5365,26 @@
       "member": "晓雅",
       "delta": 6,
       "reason": "打卡",
+      "admin": "admin",
+      "op": "add"
+    },
+    {
+      "id": "l1797694203880_vqrv",
+      "ts": "2026-12-19T15:30:03.877Z",
+      "memberId": "m1795075959696",
+      "member": "熱爱",
+      "delta": 5,
+      "reason": "批量录入验证",
+      "admin": "admin",
+      "op": "add"
+    },
+    {
+      "id": "l1797694203880_9xts",
+      "ts": "2026-12-19T15:30:03.877Z",
+      "memberId": "m1795075977638",
+      "member": "星烬",
+      "delta": 5,
+      "reason": "批量录入验证",
       "admin": "admin",
       "op": "add"
     }
